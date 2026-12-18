@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 314" width="1000" height="314" font-family="Arial, sans-serif">
+<defs><linearGradient id="base" x2="1" y2=".4"><stop stop-color="#091523"/><stop offset="1" stop-color="#11243a"/></linearGradient>
+<linearGradient id="stream"><stop stop-color="#16324d"/><stop offset=".48" stop-color="#85adff"/><stop offset="1" stop-color="#69f5ce"/></linearGradient></defs>
+<rect width="1000" height="314" fill="url(#base)" rx="18"/><style>
+@keyframes select{0%,25%{opacity:1}33%,92%{opacity:.18}100%{opacity:1}}
+@keyframes grow{0%,30%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
+@keyframes result{0%,55%{opacity:0}66%,100%{opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+.step{animation:select 9s ease infinite}
+.bar{transform-origin:486px 0;animation:grow 9s ease infinite}
+.total{animation:result 9s ease infinite}}
+</style><text x="34" y="47" font-size="29" font-weight="700" fill="#f4f9ff" >ReturnIQ–360</text>
+<text x="966" y="45" font-size="16" font-weight="700" fill="#a5b8cf" text-anchor="end" letter-spacing="1">SAMPLE RETURN   /   R$  •  BRL</text>
+<rect x="34" y="69" width="932" height="1" fill="#344561" rx="0"/><g class="step" style="animation-delay:0s"><rect x="34" y="91" width="238" height="4" fill="#85adff" rx="2"/></g><text x="34" y="132" font-size="22" font-weight="700" fill="#85adff" >01    Select item</text>
+<g class="step" style="animation-delay:3s"><rect x="299" y="91" width="380" height="4" fill="#69f5ce" rx="2"/></g><text x="299" y="132" font-size="22" font-weight="700" fill="#69f5ce" >02    Add costs</text>
+<g class="step" style="animation-delay:6s"><rect x="709" y="91" width="257" height="4" fill="#69f5ce" rx="2"/></g><text x="709" y="132" font-size="22" font-weight="700" fill="#69f5ce" >03    Report</text>
+<text x="34" y="185" font-size="26" font-weight="700" fill="#f4f9ff" >Order #1042</text>
+<text x="34" y="220" font-size="20" font-weight="400" fill="#a5b8cf" >Item 2  ·  Delivered</text>
+<text x="34" y="266" font-size="19" font-weight="400" fill="#69f5ce" >No previous return</text>
+<text x="299" y="183" font-size="20" font-weight="400" fill="#f4f9ff" >Pickup</text>
+<text x="463" y="183" font-size="20" font-weight="700" fill="#a5b8cf" text-anchor="end">15</text>
+<rect x="486" y="168" width="184" height="14" fill="#23394f" rx="6"/><g class="bar"><rect x="486" y="168" width="184" height="14" fill="#69f5ce" rx="6"/></g><text x="299" y="226" font-size="20" font-weight="400" fill="#f4f9ff" >Inspection</text>
+<text x="463" y="226" font-size="20" font-weight="700" fill="#a5b8cf" text-anchor="end">5</text>
+<rect x="486" y="211" width="184" height="14" fill="#23394f" rx="6"/><g class="bar"><rect x="486" y="211" width="61" height="14" fill="#69f5ce" rx="6"/></g><text x="299" y="269" font-size="20" font-weight="400" fill="#f4f9ff" >Repair</text>
+<text x="463" y="269" font-size="20" font-weight="700" fill="#a5b8cf" text-anchor="end">10</text>
+<rect x="486" y="254" width="184" height="14" fill="#23394f" rx="6"/><g class="bar"><rect x="486" y="254" width="123" height="14" fill="#69f5ce" rx="6"/></g><text x="709" y="182" font-size="21" font-weight="400" fill="#a5b8cf" >Handling cost</text>
+<g class="total"><text x="707" y="242" font-size="55" font-weight="700" fill="#f4f9ff" >R$ 30</text>
+</g><text x="709" y="275" font-size="18" font-weight="400" fill="#a5b8cf" >Excludes refund</text>
+</svg>
