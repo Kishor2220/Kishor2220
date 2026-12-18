@@ -1,4 +1,4 @@
-![Kishor Y — Data Engineering and Analytics. Python, SQL, PostgreSQL and Power BI.](./assets/kishor.svg)
+![Kishor Y — Data Engineering and Analytics. Python, SQL, PostgreSQL and Power BI.](./assets/kishor-portrait.svg)
 
 I'm a Computer Science student specializing in Data Science. I build data pipelines and dashboards, and I'm looking for **data engineering and analytics internships**.
 
