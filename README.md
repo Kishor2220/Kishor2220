@@ -1,42 +1,43 @@
-![Kishor Y — Data Engineering and Analytics. Python, SQL, PostgreSQL and Power BI.](./assets/kishor-portrait.svg)
+![Kishor Y — Data Engineering and Analytics](./assets/kishor-portrait.svg)
 
 I'm a Computer Science student specializing in Data Science. I build data pipelines and dashboards, and I'm looking for **data engineering and analytics internships**.
 
-## ReturnIQ-360 · E-commerce returns
+**[LinkedIn](https://www.linkedin.com/in/kishor-y-00175b325/) · [One-page résumé](https://github.com/Kishor2220/Kishor2220/blob/main/Kishor-Y-Resume.pdf) · [Run both demos](https://github.com/Kishor2220/Kishor2220/tree/main/examples)**
 
-**What does a return cost beyond the refund?** I used historical Olist orders and simulated returns to explore how pickup, inspection and repair costs add up. Python generates the cases, PostgreSQL stores them and Power BI displays the results through DirectQuery.
+![Tools I use — Python, SQL, PostgreSQL, Power BI, Git and SQLite](./assets/skills.svg)
 
-[![Sample return for order 1042, item 2. Pickup costs R$15, inspection R$5 and repair R$10, for a total of R$30 excluding the refund.](./assets/returniq.svg)](https://github.com/Kishor2220/Kishor2220/tree/main/examples)
+## ReturnIQ-360 · What does a return cost beyond the refund?
 
-[Explore the Python demo](https://github.com/Kishor2220/Kishor2220/blob/main/examples/demo.py) · [Read the SQL query](https://github.com/Kishor2220/Kishor2220/blob/main/examples/eligible.sql)
+I loaded **99,441 historical Olist orders** into PostgreSQL and kept simulated returns separate from the original sales. Python generates the cases. Power BI reads the reporting views through DirectQuery.
+
+[![Sample return for order 1042, item 2. Pickup, inspection and repair total R$30, excluding the refund.](./assets/returniq.svg)](https://github.com/Kishor2220/Kishor2220/tree/main/examples)
+
+**[Python demo](https://github.com/Kishor2220/Kishor2220/blob/main/examples/demo.py) · [SQL query](https://github.com/Kishor2220/Kishor2220/blob/main/examples/eligible.sql)**
 
 <details>
-<summary><b>Try it locally · Can the same item be returned twice?</b></summary>
+<summary><b>Watch the demo · Can two items from one order have separate returns?</b></summary>
 
-This small example uses synthetic orders and an in-memory SQLite database. All you need is Python 3 and Git.
+Yes. The SQL query checks both the order and item IDs. Item 1 already has a return, so the first pass selects item 2. The second pass finds no eligible items. This example runs locally with SQLite and synthetic data.
 
-```sh
-git clone https://github.com/Kishor2220/Kishor2220.git
-cd Kishor2220
-python examples/demo.py
-```
-
-Order 1042 has two items. Item 1 already has a return, so the first pass selects item 2. The second pass finds nothing eligible. Matching both IDs lets the items in one order have separate returns.
-
-```text
-Order #1042, item 2
-Pickup 15 + inspection 5 + repair 10 = R$ 30
-No eligible items left.
-```
-
-Try changing the status of order 1043 from `in transit` to `delivered` in the sample data. Run the script again to see which item the second pass selects.
+![Python demo output showing R$30 in handling costs and no eligible items left on the next pass.](./assets/demo.gif)
 
 </details>
+
+## Drive Sentinel · Matching pedal events to two cameras
+
+A reviewer can select a simulated brake or clutch event and inspect nearby footage. The prototype uses a shared clock and signed checkpoints. This [standalone Python example](https://github.com/Kishor2220/Kishor2220/blob/main/examples/sync.py) shows how to flag missing footage using synthetic timestamps.
+
+![Drive Sentinel example output. Both cameras have a frame for the brake event. The cabin stream has no matching frame for the clutch event.](./assets/sync.gif)
+
+[Run the examples and tests](https://github.com/Kishor2220/Kishor2220/tree/main/examples)
 
 ## More projects
 
 | Project | What I built |
 | --- | --- |
-| [GlobeNER 2.0](https://github.com/Kishor2220/GlobeNER-2.O) | A local text analysis tool that finds people, places and organizations in documents and maps their relationships in a graph. |
-| [PawLife](https://github.com/Kishor2220/Dog) | A dog and cat skin screening prototype that checks the species first and flags uncertain predictions for review. |
-| **Drive Sentinel** · Private prototype | A driving test review dashboard that matches simulated pedal events to footage from two cameras using a shared clock. |
+| [GlobeNER 2.0](https://github.com/Kishor2220/GlobeNER-2.O) | A local text analysis tool that extracts people, places and organizations from documents and maps their relationships in a graph. |
+| [PawLife](https://github.com/Kishor2220/Dog) | A Flask app that checks the animal species before running a dog or cat skin screening model and withholds uncertain predictions. |
+
+## GitHub activity
+
+[![GitHub contributions, active days and public repositories, updated daily](./assets/activity.svg)](https://github.com/Kishor2220/Kishor2220/actions/workflows/profile.yml)

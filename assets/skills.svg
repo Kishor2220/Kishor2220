@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="80" viewBox="0 0 1000 80">
+<rect width="1000" height="80" rx="14" fill="#0e2135"/>
+<g font-family="Arial,sans-serif" font-weight="600" font-size="21" fill="#eff7ff">
+<text x="74" y="48">Python</text><text x="237" y="48">SQL</text><text x="368" y="48">PostgreSQL</text><text x="585" y="48">Power BI</text><text x="772" y="48">Git</text><text x="886" y="48">SQLite</text>
+</g>
+<g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 30L30 40L40 50M54 30L64 40L54 50M51 24L43 56" stroke="#76baff"/>
+<path d="M185 26H217V54H185ZM185 35H217M185 44H217M196 35V54" stroke="#69f5ce"/>
+<g stroke="#89baff"><ellipse cx="335" cy="28" rx="15" ry="6"/><path d="M320 28V52C320 60 350 60 350 52V28M320 40C320 48 350 48 350 40"/></g>
+<path d="M546 53V44M556 53V35M566 53V26" stroke="#ffcf59" stroke-width="7"/>
+<g stroke="#ff9275"><circle cx="733" cy="28" r="4"/><circle cx="733" cy="54" r="4"/><circle cx="752" cy="30" r="4"/><path d="M733 32V50M733 46Q752 46 752 34"/></g>
+<path d="M835 34L852 24L869 34L852 44ZM835 42L852 52L869 42M835 50L852 60L869 50" stroke="#87dafe"/>
+</g></svg>
