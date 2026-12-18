@@ -36,7 +36,6 @@ A reviewer can select a simulated brake or clutch event and inspect nearby foota
 | Project | What I built |
 | --- | --- |
 | [GlobeNER 2.0](https://github.com/Kishor2220/GlobeNER-2.O) | A local text analysis tool that extracts people, places and organizations from documents and maps their relationships in a graph. |
-| [PawLife](https://github.com/Kishor2220/Dog) | A Flask app that checks the animal species before running a dog or cat skin screening model and withholds uncertain predictions. |
 
 ## GitHub activity
 
