@@ -1,0 +1,27 @@
+name: Refresh public profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '28 2 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/activity.py', '.github/workflows/profile.yml']
+permissions:
+  contents: write
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render the contribution calendar
+        run: python3 scripts/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save changed activity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg
+          git diff --cached --quiet || git commit -m "Refresh public GitHub activity"
+          git push
