@@ -1,0 +1,22 @@
+name: Verify Python demos
+on:
+  push:
+    branches: [main]
+    paths: ['examples/**', '.github/workflows/verify-demos.yml']
+  pull_request:
+    paths: ['examples/**', '.github/workflows/verify-demos.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python examples/demo.py
+      - run: python examples/sync.py
+      - run: python -m unittest discover -s examples -v
