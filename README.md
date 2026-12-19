@@ -1,41 +1,92 @@
+# Kishor Y · Data Engineering & Analytics
+
 ![Kishor Y — Data Engineering and Analytics](./assets/kishor-portrait.svg)
 
-I'm a Computer Science student specializing in Data Science. I build data pipelines and dashboards, and I'm looking for **data engineering and analytics internships**.
+Computer Science & Engineering (Data Science) student at Adichunchanagiri Institute of Technology, graduating in 2028. I build Python and SQL data pipelines, validate the underlying records, and turn the results into Power BI reports that support decisions.
 
-**[LinkedIn](https://www.linkedin.com/in/kishor-y-00175b325/) · [One-page résumé](https://github.com/Kishor2220/Kishor2220/blob/main/Kishor-Y-Resume.pdf) · [Run both demos](https://github.com/Kishor2220/Kishor2220/tree/main/examples)**
+**Open to data engineering and data analytics internships.**
 
-![Tools I use — Python, SQL, PostgreSQL, Power BI, Git and SQLite](./assets/skills.svg)
+**[Portfolio & interactive demos](https://kishor2220.github.io/) · [Résumé](./Kishor-Y-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kishor-y-00175b325/)**
 
-## ReturnIQ-360 · What does a return cost beyond the refund?
+## Selected projects
 
-I loaded **99,441 historical Olist orders** into PostgreSQL and kept simulated returns separate from the original sales. Python generates the cases. Power BI reads the reporting views through DirectQuery.
+### [ReturnIQ-360 — E-commerce returns analytics](https://github.com/Kishor2220/ReturnIQ-360-Analytics)
 
-[![Sample return for order 1042, item 2. Pickup, inspection and repair total R$30, excluding the refund.](./assets/returniq.svg)](https://github.com/Kishor2220/Kishor2220/tree/main/examples)
+**Business question:** What does a product return cost beyond the refund?
 
-**[Python demo](https://github.com/Kishor2220/Kishor2220/blob/main/examples/demo.py) · [SQL query](https://github.com/Kishor2220/Kishor2220/blob/main/examples/eligible.sql)**
+- Built a Python and PostgreSQL ELT pipeline for **99,441 historical Olist orders and 112,650 line items**. Kept historical sales separate from simulated returns.
+- Used the order ID and item number together to prevent duplicate returns for an individual line item.
+- Created six Power BI report pages using DirectQuery and DAX to explore return costs, risk, financial reconciliation, lifecycle, hypothetical savings and data quality.
+
+The return cases and outcomes are **simulated**, not actual customer returns.
+
+[![Example: pickup, inspection and repair cost R$30, excluding the refund.](./assets/returniq.svg)](https://kishor2220.github.io/#returniq)
+
+**[Source code](https://github.com/Kishor2220/ReturnIQ-360-Analytics) · [Power BI report walkthrough](https://kishor2220.github.io/#returniq) · [Python demo](./examples/demo.py) · [SQL query](./examples/eligible.sql)**
 
 <details>
-<summary><b>Watch the demo · Can two items from one order have separate returns?</b></summary>
+<summary>See how the composite item key prevents duplicate return cases</summary>
 
-Yes. The SQL query checks both the order and item IDs. Item 1 already has a return, so the first pass selects item 2. The second pass finds no eligible items. This example runs locally with SQLite and synthetic data.
+The SQL query checks both the order ID and item number. Item 1 already has a return, so the first pass selects item 2. The second pass finds no eligible items. This standalone example uses SQLite and synthetic data.
 
-![Python demo output showing R$30 in handling costs and no eligible items left on the next pass.](./assets/demo.gif)
+![Python demo showing R$30 in handling costs and no eligible items in the second pass.](./assets/demo.gif)
 
 </details>
 
-## Drive Sentinel · Matching pedal events to two cameras
+### [Drive Sentinel — Driving test review prototype](https://github.com/Kishor2220/drive-sentinel)
 
-A reviewer can select a simulated brake or clutch event and inspect nearby footage. The prototype uses a shared clock and signed checkpoints. This [standalone Python example](https://github.com/Kishor2220/Kishor2220/blob/main/examples/sync.py) shows how to flag missing footage using synthetic timestamps.
+**Engineering question:** What evidence can a reviewer inspect if one camera misses an event?
 
-![Drive Sentinel example output. Both cameras have a frame for the brake event. The cabin stream has no matching frame for the clutch event.](./assets/sync.gif)
+- Used Python and OpenCV to associate simulated brake and clutch events with nearby frames from two camera feeds.
+- Built a FastAPI and SQLite event pipeline with signed checkpoints for tamper-evident session logs.
+- Flagged missing footage instead of silently substituting evidence.
 
-[Run the examples and tests](https://github.com/Kishor2220/Kishor2220/tree/main/examples)
+This is a stationary mock-test prototype. The timestamp example uses synthetic data; physical camera timing and biometric accuracy are not established.
 
-## More projects
+**[Source code](https://github.com/Kishor2220/drive-sentinel) · [Python demo](./examples/sync.py) · [Reliability report](https://github.com/Kishor2220/drive-sentinel/blob/main/RELIABILITY_REPORT.md)**
 
-| Project | What I built |
+<details>
+<summary>See what happens when a camera frame is missing</summary>
+
+![Both cameras have a frame for the brake event; the cabin stream has no matching frame for the clutch event.](./assets/sync.gif)
+
+</details>
+
+### [GlobeNER 2.0 — Local named entity recognition](https://github.com/Kishor2220/GlobeNER-2.O)
+
+Worked on named entity recognition during my AI/ML internship at Capulus Technologies (October 2025–April 2026). The project combines a local NER model with pattern rules to extract entities from English text and recognize currency written with multiple numeral scripts. A knowledge graph visualizes document-level entity co-occurrence, not verified real-world relationships.
+
+**[Source code and evaluation](https://github.com/Kishor2220/GlobeNER-2.O)**
+
+## Technical skills
+
+![Tools: Python, SQL, PostgreSQL, Power BI, Git and SQLite](./assets/skills.svg)
+
+| Area | Tools and methods |
 | --- | --- |
-| [GlobeNER 2.0](https://github.com/Kishor2220/GlobeNER-2.O) | A local text analysis tool that extracts people, places and organizations from documents and maps their relationships in a graph. |
+| Data engineering | Python, SQL, PostgreSQL, SQLite, ELT, data validation |
+| Analytics | Power BI, DAX, DirectQuery, data modeling, financial reconciliation |
+| Development | Git, GitHub Actions, FastAPI, Flask, OpenCV, Node.js |
+
+## Experience and achievements
+
+- **Software Engineering Intern, AI/ML** — Capulus Technologies Private Limited, October 2025–April 2026.
+- **Third place, AIgnite 2.0 TECHXHIBIT** — Eco for Change, October 2025.
+- **Hackathon prototypes** — StackPulse (website/API monitoring) and SmartVerify (OCR-assisted product label review). [Try the portfolio demos](https://kishor2220.github.io/#hackathons).
+
+## Reproduce the examples
+
+Run two small, offline Python examples with Python 3.11+ (standard library only):
+
+```bash
+git clone https://github.com/Kishor2220/Kishor2220.git
+cd Kishor2220
+python examples/demo.py
+python examples/sync.py
+python -m unittest discover -s examples
+```
+
+[Example walkthrough and expected outputs](./examples/README.md)
 
 ## GitHub activity
 
