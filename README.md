@@ -15,10 +15,10 @@ Computer Science & Engineering (Data Science) student at Adichunchanagiri Instit
 **Business question:** What does a product return cost beyond the refund?
 
 - Built a Python and PostgreSQL ELT pipeline for **99,441 historical Olist orders and 112,650 line items**. Kept historical sales separate from simulated returns.
-- Used the order ID and item number together to prevent duplicate returns for an individual line item.
+- Used the order ID and item number together to exclude previously processed items from new simulator batches. The saved demonstration retains older repeated cases for transparency.
 - Created six Power BI report pages using DirectQuery and DAX to explore return costs, risk, financial reconciliation, lifecycle, hypothetical savings and data quality.
 
-The return cases and outcomes are **simulated**, not actual customer returns.
+The return cases and outcomes are **simulated**, not actual customer returns. [Read the data-quality limitations and verification evidence](https://github.com/Kishor2220/ReturnIQ-360-Analytics/blob/main/KNOWN_LIMITATIONS.md).
 
 [![Example: pickup, inspection and repair cost R$30, excluding the refund.](./assets/returniq.svg)](https://kishor2220.github.io/#returniq)
 
@@ -75,6 +75,8 @@ Worked on named entity recognition during my AI/ML internship at Capulus Technol
 - **Hackathon prototypes** — StackPulse (website/API monitoring) and SmartVerify (OCR-assisted product label review). [Try the portfolio demos](https://kishor2220.github.io/#hackathons).
 
 ## Reproduce the examples
+
+[![Verify Python demos](https://github.com/Kishor2220/Kishor2220/actions/workflows/verify-demos.yml/badge.svg)](https://github.com/Kishor2220/Kishor2220/actions/workflows/verify-demos.yml)
 
 Run two small, offline Python examples with Python 3.11+ (standard library only):
 
