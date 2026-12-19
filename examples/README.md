@@ -1,6 +1,6 @@
 # Two Python demos with synthetic data
 
-Run these commands from the repository root with Python 3.11 or later. Both examples use the standard library and work offline. They demonstrate individual parts of larger private prototypes.
+Run these commands from the repository root with Python 3.11 or later. Both examples use the standard library and work offline. They demonstrate individual parts of larger project repositories: [ReturnIQ-360](https://github.com/Kishor2220/ReturnIQ-360-Analytics) and [Drive Sentinel](https://github.com/Kishor2220/drive-sentinel).
 
 ```sh
 git clone https://github.com/Kishor2220/Kishor2220.git
